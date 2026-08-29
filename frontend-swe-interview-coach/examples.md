@@ -48,3 +48,21 @@
 **Follow-up question:** "Can you describe a specific stale closure bug you ran into and how you found it?" — a real war story confirms depth; a vague or generic answer downgrades this to Applied.
 
 **Flag:** Green, pending the follow-up confirming it wasn't a rehearsed line.
+
+---
+
+## Example 4 — Grading an analogy / "explain it like I'm 10" answer
+
+**Psychologist asks:**
+"I asked the candidate to explain what a closure is like I'm 10, without using the word 'closure.' They said: 'It's like a backpack the function carries around with the variables it needs inside it.' How good is that?"
+
+**Specialist responds:**
+
+**Mechanism check:** Accurate — it correctly captures that the function keeps access to variables from where it was created, not just where it's called.
+
+**Tier:** Recited. This is one of the most common closure analogies used in JavaScript tutorials, so on its own it doesn't confirm the candidate built this understanding themselves versus memorizing a well-known explanation.
+
+**Stress-test follow-up:** "In your backpack analogy, what happens if you create the same kind of function twice — do the two backpacks share what's inside, or does each get its own?" A candidate who understands the mechanism will correctly say each gets its own backpack; a candidate who only memorized the analogy will often hesitate or get this wrong.
+
+**Flag:** Yellow — plausible and correctly stated, but untested. Ask the stress-test question before treating this as strong signal.
+

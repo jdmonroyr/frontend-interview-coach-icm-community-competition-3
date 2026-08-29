@@ -12,6 +12,11 @@ Or test a resume claim:
 
 > "Candidate says they 'owned the frontend architecture' with 2 years of experience — is that believable?"
 
+You can also ask it for an "explain it like I'm 10" / analogy question to test whether a candidate can genuinely abstract a concept instead of reciting it, then paste their answer for a read:
+
+> "Give me a question to test whether they can explain the virtual DOM in plain language."
+> "They said: [answer]. How good is that?"
+
 ## What to expect
 
 A structured answer with:
@@ -27,4 +32,4 @@ It will never tell you whether to hire the candidate. It tells you what their an
 - `identity.md` — who this specialist is and what it explicitly won't cover
 - `rules.md` — the response format, tone, and hard boundaries
 - `examples.md` — three worked examples of the specialist in action
-- `reference/` — glossary, a Buzzword/Applied/Deep rubric, answer-pattern guide, and a bank of calibrated follow-up questions by topic
+- `reference/` — glossary, a Buzzword/Applied/Deep rubric, answer-pattern guide, calibrated follow-up questions by topic, and an analogy/abstraction question bank with its own Recited/Illustrative/Generative grading scale

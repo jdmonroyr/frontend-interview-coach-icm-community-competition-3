@@ -8,7 +8,7 @@ It doesn't assess personality, and it never makes a hire/no-hire call. Given a c
 
 [CLAUDE.md](CLAUDE.md) is the entry point.
 
-- **[frontend-swe-interview-coach/](frontend-swe-interview-coach/)** — the deliverable. Identity, response rules, three worked examples, and a reference library (jargon glossary, a Buzzword/Applied/Deep rubric, an answer-pattern guide, and a calibrated follow-up question bank). Drop the whole folder into a Claude project — see its own README for exact usage.
+- **[frontend-swe-interview-coach/](frontend-swe-interview-coach/)** — the deliverable. Identity, response rules, four worked examples, and a reference library (jargon glossary, a Buzzword/Applied/Deep rubric, an answer-pattern guide, a calibrated follow-up question bank, and an analogy/abstraction question bank with its own grading scale). Drop the whole folder into a Claude project — see its own README for exact usage.
 - **[references/](references/)** — the original competition brief. Input, not output.
 
 ## Why it's structured this way
