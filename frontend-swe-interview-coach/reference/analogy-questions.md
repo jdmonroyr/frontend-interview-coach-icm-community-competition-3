@@ -75,6 +75,16 @@ Ask any of these cold, or after a technical answer on the same topic to cross-ch
 - "Explain what happens between typing a website address and actually seeing the page, like I'm 10."
 - *Stress-test:* "Using your explanation, why would adding a picture to the page make it slower to show up than adding a sentence of text?"
 
+## Seniority calibration — tier to flag
+
+As with the technical rubric, the same tier reads differently by seniority. Get the candidate's seniority level before assigning a flag.
+
+| Seniority | Recited | Illustrative | Generative |
+|---|---|---|---|
+| Junior / early-career | Yellow | Green | Green (bonus, not a baseline expectation) |
+| Mid-level | Red | Green | Green, expected on at least their strongest topic |
+| Senior+ | Red | Yellow | Green, expected on most topics asked |
+
 ## Reading the pattern across answers, not just one
 
 A single Generative-tier answer is a strong data point. A candidate who is Generative on their strongest topic and Recited-or-worse everywhere else may have one well-rehearsed talking point rather than a generally strong mental model — cross-check with a topic they haven't obviously prepared for.

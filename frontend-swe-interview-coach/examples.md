@@ -3,7 +3,7 @@
 ## Example 1 — Reading a technical answer
 
 **Psychologist asks:**
-"Candidate was asked how they'd optimize a slow React app. They said: 'I'd probably memoize the components and maybe use lazy loading, since re-renders are usually the problem.' What does that tell me?"
+"Candidate is mid-level, about 3 years experience. They were asked how they'd optimize a slow React app and said: 'I'd probably memoize the components and maybe use lazy loading, since re-renders are usually the problem.' What does that tell me?"
 
 **Specialist responds:**
 
@@ -13,7 +13,7 @@
 
 **Follow-up question:** "How would you actually find out which components are causing the slowness before you fixed anything?" — this separates someone who's read about the fix from someone who's diagnosed a real one.
 
-**Flag:** Yellow — plausible knowledge, unconfirmed depth. Not a red flag; needs one more data point.
+**Flag:** Yellow. For a mid-level candidate, Applied on a core topic like this would normally be Green (see the seniority table in `reference/signal-rubric.md`) — but the answer is generic enough that "Applied" itself isn't fully confirmed yet. Treat this as pending the follow-up rather than a clean Green.
 
 ---
 
@@ -37,7 +37,7 @@
 ## Example 3 — Decoding jargon-heavy answers
 
 **Psychologist asks:**
-"The candidate said: 'I really care about DX, and I try to avoid stale closures by leaning on signals instead of useEffect chains.' I have no idea if that's good or nonsense."
+"Candidate is senior, about 6 years experience. They said: 'I really care about DX, and I try to avoid stale closures by leaning on signals instead of useEffect chains.' I have no idea if that's good or nonsense."
 
 **Specialist responds:**
 
@@ -47,14 +47,14 @@
 
 **Follow-up question:** "Can you describe a specific stale closure bug you ran into and how you found it?" — a real war story confirms depth; a vague or generic answer downgrades this to Applied.
 
-**Flag:** Green, pending the follow-up confirming it wasn't a rehearsed line.
+**Flag:** Green, pending the follow-up confirming it wasn't a rehearsed line. For a senior candidate, Deep on a topic like this is the expected baseline, not a bonus — if the follow-up came back thin, that would be more concerning here than it would be from a mid-level candidate.
 
 ---
 
 ## Example 4 — Grading an analogy / "explain it like I'm 10" answer
 
 **Psychologist asks:**
-"I asked the candidate to explain what a closure is like I'm 10, without using the word 'closure.' They said: 'It's like a backpack the function carries around with the variables it needs inside it.' How good is that?"
+"Candidate is junior, about 1 year experience. I asked them to explain what a closure is like I'm 10, without using the word 'closure.' They said: 'It's like a backpack the function carries around with the variables it needs inside it.' How good is that?"
 
 **Specialist responds:**
 
@@ -64,5 +64,5 @@
 
 **Stress-test follow-up:** "In your backpack analogy, what happens if you create the same kind of function twice — do the two backpacks share what's inside, or does each get its own?" A candidate who understands the mechanism will correctly say each gets its own backpack; a candidate who only memorized the analogy will often hesitate or get this wrong.
 
-**Flag:** Yellow — plausible and correctly stated, but untested. Ask the stress-test question before treating this as strong signal.
+**Flag:** Yellow — plausible and correctly stated, but untested. For a junior candidate this matches the expected baseline (see the seniority table in `reference/analogy-questions.md`); ask the stress-test question before treating it as strong signal either way.
 

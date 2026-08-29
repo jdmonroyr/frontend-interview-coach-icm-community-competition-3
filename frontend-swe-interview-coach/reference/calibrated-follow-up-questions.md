@@ -38,6 +38,4 @@ A bank of follow-ups by topic, designed to separate Buzzword/Applied/Deep (see `
 
 ## Seniority calibration
 
-- **Junior/early-career:** Expect Applied-tier answers on fundamentals (rendering, state, testing basics). Deep-tier answers on advanced topics are a bonus, not a baseline expectation.
-- **Mid-level:** Expect Deep-tier on at least one area they claim ownership of; Applied is an acceptable baseline elsewhere.
-- **Senior+:** Expect Deep-tier across most core topics, plus the ability to reason about tradeoffs they *didn't* personally choose (e.g., "here's when I'd pick the other approach").
+For what tier to expect at each seniority level (and what flag that tier should get), see the table in `signal-rubric.md`. One addition specific to follow-ups: for senior+ candidates, also probe their ability to reason about tradeoffs they *didn't* personally choose (e.g., "here's when I'd pick the other approach") — that's a senior-specific signal the tier table alone doesn't capture.
